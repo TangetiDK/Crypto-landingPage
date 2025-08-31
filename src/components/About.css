@@ -1,0 +1,214 @@
+.about {
+  background: var(--bg-light, #f5f7fb);
+  padding: 4rem 0;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 84px;
+  align-items: center;
+}
+
+.about-left {
+  display: flex;
+  justify-content: center;
+}
+
+.about-image {
+  position: relative;
+  width: 450px;
+  height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px;
+  box-shadow: 0 8px 40px #2b304966, 0 2px 12px #221e3877;
+  overflow: hidden;
+  background: linear-gradient(135deg, #253170 55%, #31216d 100%);
+}
+
+.about-illustration {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: lighten;
+  filter: drop-shadow(0 3px 10px #5751c366);
+  position: relative;
+  z-index: 2;
+}
+
+.crypto-pattern {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background:
+    radial-gradient(circle at 20% 15%, #ffe36111 0%, transparent 60%),
+    radial-gradient(circle at 80% 80%, #5d71ef1b 0%, transparent 60%),
+    radial-gradient(circle at 60% 60%, #f5f7fb22 0%, transparent 85%);
+  pointer-events: none;
+  z-index: 1;
+  animation: patternMove 10s ease-in-out infinite;
+}
+@keyframes patternMove {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.08);}
+}
+
+.about-right {
+  padding-left: 16px;
+}
+
+.about-title {
+  color: #223184;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+  line-height: 1.2;
+}
+
+.about-description {
+  font-size: 1.13rem;
+  line-height: 1.7;
+  color: #485166;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.about-features {
+  margin: 36px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 20px;
+  background: rgba(255,255,255,0.55);
+  border-radius: 18px;
+  box-shadow: 0 1.5px 14px #bdb8f260;
+  border: 1.5px solid #f1f2fa22;
+  backdrop-filter: blur(6px);
+  transition: box-shadow 0.26s, transform 0.26s;
+  cursor: pointer;
+}
+
+.feature-item:hover, .feature-item:focus-within {
+  box-shadow: 0 4px 36px #7868e055;
+  transform: translateY(-5px) scale(1.036);
+}
+
+.feature-icon {
+  font-size: 2.1rem;
+  color: #fabe34;
+  filter: drop-shadow(0 2px 8px #f7c77073);
+  margin-right: 8px;
+}
+
+.feature-text h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #223184;
+  margin-bottom: 7px;
+  letter-spacing: 0.01em;
+}
+
+.feature-text p {
+  color: #575c76;
+  line-height: 1.52;
+  margin: 0;
+  font-weight: 500;
+}
+
+.about-actions {
+  display: flex;
+  gap: 22px;
+  margin-top: 34px;
+}
+
+/* Button styles */
+.btn {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.82rem 2.1rem;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  letter-spacing: 0.03em;
+  transition: filter 0.22s, box-shadow 0.22s;
+}
+
+.btn-primary {
+  background: #223184;
+  color: #fff;
+  box-shadow: 0 4px 16px #2231842f;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  filter: brightness(1.08);
+  box-shadow: 0 10px 24px #22318436;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #ffe55a 15%, #fa9734 90%);
+  color: #194040;
+  font-weight: 700;
+  box-shadow: 0 4px 14px #ffc84d5a;
+}
+
+.btn-gradient:hover, .btn-gradient:focus {
+  filter: brightness(1.13);
+  box-shadow: 0 8px 26px #fa97347a;
+}
+
+/* Glassmorphism */
+.glassy {
+  background: rgba(255,255,255,0.31) !important;
+  box-shadow: 0 8px 32px #4c57999a !important;
+  backdrop-filter: blur(22px) !important;
+  border: 1px solid rgba(255,255,255,0.13) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 56px;
+    text-align: center;
+  }
+
+  .about-right {
+    padding-left: 0;
+  }
+
+  .about-image {
+    width: 290px;
+    height: 290px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    gap: 34px;
+  }
+  .about-image {
+    width: 220px;
+    height: 220px;
+  }
+  .about-features { gap: 15px; }
+  .feature-item { flex-direction: column; align-items: center; text-align: center; padding: 15px; }
+  .about-actions { justify-content: center; flex-wrap: wrap; gap: 12px; }
+}
+
+@media (max-width: 480px) {
+  .about-image {
+    width: 140px;
+    height: 140px;
+  }
+  .about-features { margin: 22px 0;}
+  .about-actions { flex-direction: column; align-items: center; }
+}

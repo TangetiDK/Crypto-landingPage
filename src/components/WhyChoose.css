@@ -1,0 +1,150 @@
+.why-choose {
+  background: white;
+  padding-bottom: 2rem;
+}
+
+.why-choose-header {
+  text-align: center;
+  margin-bottom: 60px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+}
+
+.reasons-carousel {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  -webkit-overflow-scrolling: touch;
+  outline: none;
+}
+
+.reasons-carousel::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.reason-card {
+  flex: 0 0 280px;
+  scroll-snap-align: center;
+  background: #f0f4ff; /* Light subtle background */
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.05);
+  border: 2px solid transparent;
+  transition: none; /* Remove hover transition */
+  cursor: default;
+  color: #223184;
+}
+
+.reason-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  display: block;
+  color: inherit;
+}
+
+.reason-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #223184;
+  margin-bottom: 18px;
+  line-height: 1.3;
+}
+
+.reason-description {
+  font-size: 1.075rem;
+  line-height: 1.7;
+  color: #4a5568;
+  margin: 0;
+  padding: 0 5px;
+}
+
+.reason-hover-effect {
+  display: none; /* Remove hover effect */
+}
+
+.carousel-wrapper {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(34, 49, 132, 0.85);
+  color: white;
+  font-size: 1.5rem;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 6px 20px rgba(26, 35, 126, 0.8);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.carousel-btn:hover,
+.carousel-btn:focus {
+  background: rgba(55, 73, 173, 0.95);
+  /* transform: scale(1.14); */
+}
+
+.carousel-btn-left {
+  left: -54px;
+}
+
+.carousel-btn-right {
+  right: -54px;
+}
+
+@media (max-width: 1024px) {
+  .reasons-carousel {
+    gap: 18px;
+  }
+
+  .reason-card {
+    flex: 0 0 250px;
+  }
+
+  .carousel-btn-left {
+    left: -38px;
+  }
+
+  .carousel-btn-right {
+    right: -38px;
+  }
+}
+
+@media (max-width: 600px) {
+  .reasons-carousel {
+    gap: 16px;
+  }
+
+  .reason-card {
+    flex: 0 0 200px;
+  }
+
+  .carousel-btn {
+    font-size: 1.3rem;
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 400px) {
+  .reason-card {
+    flex: 0 0 180px;
+  }
+}

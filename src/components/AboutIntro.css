@@ -1,0 +1,120 @@
+.about-intro-card {
+  background: #202125;
+  color: #fff;
+  border-radius: 32px;
+  padding: 2.9rem 2.2rem;
+  max-width: 80%;
+  margin: 40px auto;
+  box-shadow: 0 7px 32px #0d0f1848;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  border: none;
+}
+
+.card-with-grid-bg {
+  background:
+    repeating-linear-gradient(
+      to right,
+      #222 0px,
+      #222 1px,
+      transparent 1px,
+      transparent 60px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      #222 0px,
+      #222 1px,
+      transparent 1px,
+      transparent 60px
+    );
+  border-radius: 32px;
+  background-color: #18181b;
+  /* Add padding, box-shadow or other styles as needed */
+}
+
+
+.about-intro-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.012em;
+  background: #b82a5c;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-intro-desc {
+  font-size: 1.0rem;
+  color: #d4d7e8;
+  font-weight: 500;
+  margin-bottom: 0.6em;
+  line-height: 1.7;
+}
+
+.about-intro-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.18rem;
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 410px;
+}
+
+.about-intro-input {
+  padding: 0.84rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 24px 0 0 24px;
+  border: none;
+  background: #18181b;
+  color: #fff;
+  outline: none;
+  flex: 1;
+  box-shadow: 0 2px 8px #4446511c;
+  border-right: 1.5px solid #393a40;
+  transition: background 0.2s;
+}
+
+.about-intro-input:focus {
+  background: #232336;
+}
+
+.about-intro-btn {
+  padding: 0.84rem 2.1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  background:#3f5efb;
+  color: #fff;
+  border: none;
+  border-radius: 0 24px 24px 0;
+  cursor: pointer;
+  box-shadow: 0 4px 16px #fc466b28;
+  /* transition: background 0.23s; */
+}
+
+.about-intro-btn:hover,
+.about-intro-btn:focus {
+  background: #3f5efb;
+}
+
+@media (max-width: 600px) {
+  .about-intro-card {
+    padding: 1.2rem 0.8rem;
+    border-radius: 20px;
+  }
+  .about-intro-title {
+    font-size: 1.25rem;
+  }
+  .about-intro-form {
+    flex-direction: column;
+    gap: 0.55rem;
+    max-width: 100%;
+  }
+  .about-intro-input, .about-intro-btn {
+    border-radius: 24px;
+    width: 100%;
+  }
+}
